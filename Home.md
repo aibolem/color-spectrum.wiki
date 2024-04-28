@@ -10,3 +10,7 @@ preview image has to be turned, but it was not just image ...
 So, I just put under by Å_$₽€©т℞იm .png image
 
 [Å_$₽€©т℞იm](https://raw.githubusercontent.com/aibolem/color-spectrum/gh-pages/preview.png)
+
+to get that
+
+![image](https://github.com/aibolem/color-spectrum/assets/102619282/badf15a4-16e3-4016-97c1-b4ad2c217652)
