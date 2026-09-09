@@ -1,7 +1,12 @@
-[Welcome to the color-spectrum wiki!
-](https://github.com/aibolem/color-spectrum/wiki/)
+[Welcome to the color-spectrum wiki!](https://github.com/aibolem/color-spectrum/wiki/)
 
-https://aibolem.github.io/color-spectrum/
+left to right
+
+https://aibolem.github.io/color-spectrum/l-index.html
+
+right to left
+
+https://aibolem.github.io/color-spectrum/r-index.html
 
 preview image has to be turned, but it was not just image ...
 
