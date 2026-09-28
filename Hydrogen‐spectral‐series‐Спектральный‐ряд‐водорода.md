@@ -69,6 +69,13 @@ A domain coloring graph of the function ⁠ <span class="num">(<i>z</i><sup>2</s
 
 <img width="370" height="370" alt="image" src="https://github.com/user-attachments/assets/be036367-6c82-4fc0-a1a5-4249234d548e" />
 
+https://www.desmos.com/3d/yczo1py9t9
+
+<img width="803" height="315" alt="image" src="https://github.com/user-attachments/assets/d200f2a8-67f9-4811-8404-9d2dc4822715" />
+
+
+https://www.reddit.com/r/desmos/comments/1t71i6s/infinite_resolution_domain_coloring_for_2d_3d/
+
 ___
 
 # Everything began at Viniçia at Leo's lab (I have enougth materials and anicent & scientific language skills to understand on genetic intuitive stages, but to explain to you I need bit your help please! ... of course if you interested in alternative reality model, vich existed or could be exist on the same planet alternatives):
