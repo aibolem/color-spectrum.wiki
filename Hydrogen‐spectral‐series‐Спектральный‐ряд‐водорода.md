@@ -62,7 +62,9 @@ https://en.wikipedia.org/wiki/Digamma_function
 
 <img width="579" height="445" alt="image" src="https://github.com/user-attachments/assets/725f5a86-ce2d-4bff-814b-f3d1b69869cc" />
 
-A domain coloring graph of the function ⁠ (z2 − 1)(z − 2 − i)2 / z2 + 2 + 2i ⁠. Darker spots mark moduli near zero, brighter spots are farther away from the origin. The color encodes the argument. The function has zeros for ±1, (2 + i) and poles at {\displaystyle \pm {\sqrt {-2-2i}}.}
+A domain coloring graph of the function ⁠ <span class="num">(<i>z</i><sup>2</sup> − 1)(<i>z</i> − 2 − <i>i</i>)<sup>2</sup></span> ⁠. Darker spots mark moduli near zero, brighter spots are farther away from the origin. The color encodes the argument. The function has zeros for ±1, (2 + i) and poles at 
+<img width="97" height="24" alt="image" src="https://github.com/user-attachments/assets/b4d9dcd8-f366-4e05-85c0-978731af3c2c" />
+
 
 ___
 
