@@ -65,6 +65,9 @@ https://en.wikipedia.org/wiki/Digamma_function
 A domain coloring graph of the function ⁠ <span class="num">(<i>z</i><sup>2</sup> − 1)(<i>z</i> − 2 − <i>i</i>)<sup>2</sup></span> ⁠. Darker spots mark moduli near zero, brighter spots are farther away from the origin. The color encodes the argument. The function has zeros for ±1, (2 + i) and poles at 
 <img width="97" height="24" alt="image" src="https://github.com/user-attachments/assets/b4d9dcd8-f366-4e05-85c0-978731af3c2c" />
 
+[Image Search Results:](https://www.google.com/search?vsrid=CMuNtabKnKfLlwEQAhgBIiRiMDI2MGZiOC0xMjI4LTRmM2MtODU0ZC05NWY2MGU1MzVjY2YygQEiAmx1KAFCcwoubGZlLWR1bW15OjA0MDMyODhkLTlkNWQtNDY3OC1iODk2LTMxZjZkODM5OWJkYRJBCj8vYm5zL2x1L2JvcmcvbHUvYm5zL2xlbnMtZnJvbnRlbmQtYXBpL3Byb2QubGVucy1mcm9udGVuZC1hcGkvNTBaBAoCbHU407CE4oKRlwM&vsint=CAIqDAoCCAcSAggKGAEgATojChYNAAAAPxUAAAA_HQAAgD8lAACAPzABEPICGPICJQAAgD8&udm=26&lns_mode=un&source=lns.web.gsbubb&vsdim=370,370&gsessionid=1OCBolaEZW_9sxvRpBUpoGey2gzeYwslr7Wur_BnJlOL4jwPOva7ag&lsessionid=Hvo6rlOP8sZMhJF5srcedB1ljljhB-dppk_k_CzfwlsxWupRyO1x5g&lns_surface=26&authuser=0&lns_vfs=c&qsubts=1790589788340&biw=1280&bih=530&hl=en-FR)
+
+<img width="370" height="370" alt="image" src="https://github.com/user-attachments/assets/be036367-6c82-4fc0-a1a5-4249234d548e" />
 
 ___
 
