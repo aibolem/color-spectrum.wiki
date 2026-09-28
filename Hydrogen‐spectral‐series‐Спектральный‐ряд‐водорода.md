@@ -50,7 +50,21 @@ ___
 
 <img width="370" height="370" alt="image" src="https://github.com/user-attachments/assets/a5e6c5ee-ad22-4c4a-8922-9b65e96ca28d" />
 
+similaritys:
 
+[Digamma](https://en.wikipedia.org/wiki/Digamma_function)
+
+https://en.wikipedia.org/wiki/Digamma_function
+
+<img width="590" height="438" alt="image" src="https://github.com/user-attachments/assets/8e396656-cb78-432d-a571-a7e3f7d32d6f" />
+
+[Domain_coloring](https://en.wikipedia.org/wiki/Domain_coloring)
+
+<img width="579" height="445" alt="image" src="https://github.com/user-attachments/assets/725f5a86-ce2d-4bff-814b-f3d1b69869cc" />
+
+A domain coloring graph of the function ⁠ (z2 − 1)(z − 2 − i)2 / z2 + 2 + 2i ⁠. Darker spots mark moduli near zero, brighter spots are farther away from the origin. The color encodes the argument. The function has zeros for ±1, (2 + i) and poles at {\displaystyle \pm {\sqrt {-2-2i}}.}
+
+___
 
 # Everything began at Viniçia at Leo's lab (I have enougth materials and anicent & scientific language skills to understand on genetic intuitive stages, but to explain to you I need bit your help please! ... of course if you interested in alternative reality model, vich existed or could be exist on the same planet alternatives):
 
