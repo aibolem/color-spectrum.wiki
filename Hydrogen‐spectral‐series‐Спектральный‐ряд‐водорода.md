@@ -41,7 +41,7 @@ ___
 
 
 
-# [π involved logarythm](https://en.wikipedia.org/wiki/Logarithm) main article by Aibolem barionleg [see here:  Hydrogen‐spectral‐series‐Спектральный‐ряд‐водорода](https://github.com/aibolem/color-spectrum/wiki/Hydrogen‐spectral‐series‐Спектральный‐ряд‐водорода)
+# # [π involved](https://github.com/aibolem/00/wiki/3.142857142857143) [logarythm](https://en.wikipedia.org/wiki/Logarithm) main article by Aibolem barionleg [see here:  Hydrogen‐spectral‐series‐Спектральный‐ряд‐водорода](https://github.com/aibolem/color-spectrum/wiki/Hydrogen‐spectral‐series‐Спектральный‐ряд‐водорода)
 
 [<img width="500" height="375" alt="image" src="https://github.com/user-attachments/assets/344cb870-ee72-483e-80c5-e9cd4a1ca2ca" />
 ](https://en.wikipedia.org/wiki/Logarithm)
