@@ -46,6 +46,12 @@ ___
 [<img width="500" height="375" alt="image" src="https://github.com/user-attachments/assets/344cb870-ee72-483e-80c5-e9cd4a1ca2ca" />
 ](https://en.wikipedia.org/wiki/Logarithm)
 
+.svg image inhalt (.png):
+
+<img width="370" height="370" alt="image" src="https://github.com/user-attachments/assets/a5e6c5ee-ad22-4c4a-8922-9b65e96ca28d" />
+
+
+
 # Everything began at Viniçia at Leo's lab (I have enougth materials and anicent & scientific language skills to understand on genetic intuitive stages, but to explain to you I need bit your help please! ... of course if you interested in alternative reality model, vich existed or could be exist on the same planet alternatives):
 
 [Braille_Patterns](https://en.wikipedia.org/wiki/Braille_Patterns)
