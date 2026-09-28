@@ -33,3 +33,25 @@ https://observablehq.com/@mariodelgadosr/balmer-series-spectral-lines-of-the-hyd
 ![image](https://github.com/aibolem/TbIICSA_p_beta_Ch/assets/102619282/1119a39b-1460-43ee-bb4e-29481a141809)
 
 Arc marks are circular arcs defined by a center point plus angular and radial extents. Arc marks are typically used for radial plots such as pie and donut charts.
+
+___
+___
+
+
+
+# [π involved logarythm](https://en.wikipedia.org/wiki/Logarithm) main article by Aibolem barionleg [see here:  Hydrogen‐spectral‐series‐Спектральный‐ряд‐водорода](https://github.com/aibolem/color-spectrum/wiki/Hydrogen‐spectral‐series‐Спектральный‐ряд‐водорода)
+
+[<img width="500" height="375" alt="image" src="https://github.com/user-attachments/assets/344cb870-ee72-483e-80c5-e9cd4a1ca2ca" />
+](https://en.wikipedia.org/wiki/Logarithm)
+
+# Everything began at Viniçia at Leo's lab (I have enougth materials and anicent & scientific language skills to understand on genetic intuitive stages, but to explain to you I need bit your help please! ... of course if you interested in alternative reality model, vich existed or could be exist on the same planet alternatives):
+
+[Braille_Patterns](https://en.wikipedia.org/wiki/Braille_Patterns)
+
+[<img width="92" height="92" alt="image" src="https://github.com/user-attachments/assets/032905dc-9790-415e-8dc0-8dc23c8281ce" />
+](https://en.wikipedia.org/wiki/Braille_Patterns)
+
+[Composite_numbers](https://en.wikipedia.org/wiki/Prime_number)
+
+[<img width="500" height="703" alt="image" src="https://github.com/user-attachments/assets/56a08f68-3dfc-4fdd-9985-091969a741ae" />
+](https://en.wikipedia.org/wiki/Prime_number)
