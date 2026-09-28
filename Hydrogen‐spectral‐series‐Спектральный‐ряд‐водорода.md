@@ -1,3 +1,5 @@
+[Hydrogen‐spectral‐series‐Спектральный‐ряд‐водорода](https://github.com/aibolem/color-spectrum/wiki/Hydrogen‐spectral‐series‐Спектральный‐ряд‐водорода)
+
 https://en.wikipedia.org/wiki/Hydrogen_spectral_series
 
 Ряд Бальмера ( n′  = 2) 
